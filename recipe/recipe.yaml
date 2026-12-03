@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: vaspparser
-  version: 0.1.2
+  version: "0.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4d2acab7bbcddf4a5e583d5c6cb8d9fde17d81d8e2f2112325ae2e44553aaef5
+  sha256: 9db37b4ecfe7cdaa21631a3a94833e9ea464495f899e593991116195f0f6d0bc
 
 build:
   number: 0
